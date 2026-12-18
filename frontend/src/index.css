@@ -1,0 +1,21 @@
+
+/* Remove default browser spacing */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Global body styling */
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f7fb;
+  color: #172033;
+  min-width: 320px;
+  min-height: 100vh;
+}
+
+/* Remove default button font differences */
+button {
+  font-family: inherit;
+}
