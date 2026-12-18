@@ -187,9 +187,6 @@ The following operations were tested during development:
 Frontend functionality was tested through the browser.
 
 ## Screenshots
-
-Application screenshots will be added here.
-
 Suggested screenshots:
 
 1. Dashboard
