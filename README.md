@@ -36,16 +36,12 @@ JobTrack-MERN/
 ├── backend/
 │   ├── config/
 │   │   └── db.js
-│   │
 │   ├── controllers/
 │   │   └── applicationController.js
-│   │
 │   ├── models/
 │   │   └── Application.js
-│   │
 │   ├── routes/
 │   │   └── applicationRoutes.js
-│   │
 │   ├── .env.example
 │   ├── .gitignore
 │   ├── package.json
@@ -53,16 +49,22 @@ JobTrack-MERN/
 │
 ├── frontend/
 │   ├── src/
-│   │   ├── assets/
 │   │   ├── App.jsx
 │   │   ├── App.css
 │   │   ├── index.css
 │   │   └── main.jsx
-│   │
 │   ├── public/
 │   ├── .gitignore
 │   ├── package.json
 │   └── index.html
+│
+├── screenshots/
+│   ├── dashboard.png
+│   ├── applications.png
+│   ├── add-application.png
+│   ├── add-application_2.png
+│   ├── edit-application.png
+│   └── search_and_filter.png
 │
 └── README.md
 ```
@@ -71,8 +73,6 @@ JobTrack-MERN/
 
 ### Prerequisites
 
-Make sure the following are installed:
-
 - Node.js and npm
 - MongoDB Community Server
 - Git
@@ -80,22 +80,18 @@ Make sure the following are installed:
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/ishravansankpal/JobTrack-MERN.git
 cd JobTrack-MERN
 ```
 
-Replace `YOUR_GITHUB_REPOSITORY_URL` with your actual GitHub repository URL.
-
 ### 2. Backend Setup
-
-Open a terminal and navigate to the backend folder:
 
 ```bash
 cd backend
 npm install
 ```
 
-Create a `.env` file in the backend folder using `.env.example` as a reference.
+Create a `.env` file inside the backend folder using `.env.example` as a reference.
 
 Configure the environment variables:
 
@@ -110,13 +106,11 @@ Start the backend development server:
 npm run dev
 ```
 
-The backend will run at:
-
-`http://localhost:5000`
+Backend URL: `http://localhost:5000`
 
 ### 3. Frontend Setup
 
-Open another terminal and navigate to the frontend folder:
+Open another terminal from the project root:
 
 ```bash
 cd frontend
@@ -124,9 +118,7 @@ npm install
 npm run dev
 ```
 
-Open the local development URL displayed in the terminal, usually:
-
-`http://localhost:5173`
+Frontend URL: `http://localhost:5173`
 
 Make sure MongoDB is running before starting the backend.
 
@@ -171,35 +163,49 @@ Combine search and filtering:
 
 ## Testing
 
-Backend APIs were tested using Postman.
+Backend APIs were tested using Postman, and frontend functionality was tested through the browser.
 
-The following operations were tested during development:
+The following operations were tested:
 
 - Creating job applications.
 - Retrieving all applications.
 - Retrieving an application using its ID.
 - Updating application details.
-- Deleting an application.
+- Deleting applications.
 - Searching by company and job role.
 - Filtering by application status.
 - Retrieving dashboard statistics.
-
-Frontend functionality was tested through the browser.
+- Verifying dashboard updates after application changes.
 
 ## Screenshots
-Suggested screenshots:
 
-1. Dashboard
-2. Applications List
-3. Add Application Form
-4. Edit Application Form
-5. Search and Filter
+### 1. Dashboard
 
-## Code0 Usage
+![JobTrack Dashboard](screenshots/dashboard.png)
 
-Document the actual Code0 VS Code Extension activities performed during development here.
+### 2. Applications List
 
-Add genuine activity descriptions or screenshots before submission.
+![Applications List](screenshots/applications.png)
+
+### 3. Add Application Form
+
+![Add Application Form](screenshots/add-application.png)
+
+### 4. Application Added Successfully
+
+![Application Added Successfully](screenshots/add-application_2.png)
+
+### 5. Edit Application Form
+
+![Edit Application Form](screenshots/edit-application.png)
+
+### 6. Search and Filter
+
+![Search and Filter](screenshots/search_and_filter.png)
+
+## AI Development Tool – Code0
+
+Document the actual Code0 activities performed during development here. Include the task, how Code0 assisted, what was independently verified, and the outcome.
 
 ## Current Limitations
 
