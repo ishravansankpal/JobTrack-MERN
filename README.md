@@ -203,10 +203,6 @@ The following operations were tested:
 
 ![Search and Filter](screenshots/search_and_filter.png)
 
-## AI Development Tool – Code0
-
-Document the actual Code0 activities performed during development here. Include the task, how Code0 assisted, what was independently verified, and the outcome.
-
 ## Current Limitations
 
 - No user authentication or individual user accounts.
